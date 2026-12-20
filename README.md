@@ -1,4 +1,4 @@
-内容仓库：`miaoxintechnology/miaoxintechnology-szmtk-content`
+# miaoxintechnology-szmtk-content
 
 ```text
 data/
