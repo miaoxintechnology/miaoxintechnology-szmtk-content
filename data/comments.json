@@ -1,0 +1,16 @@
+{
+  "schema": "zhibank-comments",
+  "schemaVersion": 1,
+  "generatedAt": null,
+  "source": {
+    "platform": "shuzhimi-mini",
+    "name": "数之谜小程序",
+    "description": "来自“数之谜”小程序转载的题目讨论"
+  },
+  "sync": {
+    "provider": "shuzhimi-mini",
+    "cursor": null,
+    "updatedAt": null
+  },
+  "threads": {}
+}
