@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "name": "数之谜题库",
   "description": "全库结构与资源清单。页面启动只先读取本文件，再按 volumes 列表加载赛事题库；题库的文件路径与 files 中的搜索资源路径都相对于本文件所在目录。",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-22",
   "files": {
     "searchIndex": "search_index.json",
     "searchDesc": "search_desc_rich.json",
@@ -23,7 +23,7 @@
     {"id": "1004", "name": "高中联赛一试", "file": "volumes/v_1004.json", "count": 428, "years": 34, "size": 298485, "group": "联赛到IMO", "stage": "一试", "order": 1},
     {"id": "1003", "name": "高中联赛二试", "file": "volumes/v_1003.json", "count": 188, "years": 50, "size": 329336, "group": "联赛到IMO", "stage": "二试", "order": 2},
     {"id": "1002", "name": "中国数学奥林匹克", "file": "volumes/v_1002.json", "count": 246, "years": 41, "size": 503485, "group": "联赛到IMO", "stage": "CMO", "order": 3},
-    {"id": "1025", "name": "中国国家集训队", "file": "volumes/v_1025.json", "count": 618, "years": 34, "size": 1183311, "group": "联赛到IMO", "stage": "CTST", "order": 4},
+    {"id": "1025", "name": "中国国家集训队", "file": "volumes/v_1025.json", "count": 618, "years": 34, "size": 1183312, "group": "联赛到IMO", "stage": "CTST", "order": 4},
     {"id": "1009", "name": "国际数学奥林匹克", "file": "volumes/v_1009.json", "count": 404, "years": 67, "size": 536633, "group": "联赛到IMO", "stage": "IMO", "order": 5},
     {"id": "1017", "name": "东南数学奥林匹克", "file": "volumes/v_1017.json", "count": 288, "years": 23, "size": 372145, "group": "其他国内赛事"},
     {"id": "1076", "name": "北京创新题", "file": "volumes/v_1076.json", "count": 17, "years": 1, "size": 19816, "group": "其他国内赛事"},
