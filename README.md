@@ -4,6 +4,7 @@
 data/
   library.json              题库清单、分组、分类
   search_index.json         题目检索索引
+  search_meta.json          全库浏览轻量索引（首屏先载，不含题干）
   search_desc_rich.json     完整 Markdown 题干
   search_sol.json           解析检索文本
   search_sol_rich.json      完整 Markdown 解析

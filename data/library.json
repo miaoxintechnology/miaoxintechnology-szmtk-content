@@ -3,9 +3,10 @@
   "schemaVersion": 1,
   "name": "数之谜题库",
   "description": "全库结构与资源清单。页面启动只先读取本文件，再按 volumes 列表加载赛事题库；题库的文件路径与 files 中的搜索资源路径都相对于本文件所在目录。",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-24",
   "files": {
     "searchIndex": "search_index.json",
+    "searchMeta": "search_meta.json",
     "searchDesc": "search_desc_rich.json",
     "searchSol": "search_sol.json",
     "searchSolRich": "search_sol_rich.json",
